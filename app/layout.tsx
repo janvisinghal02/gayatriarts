@@ -1,0 +1,59 @@
+import type { Metadata, Viewport } from "next";
+import "./globals.css";
+
+export const metadata: Metadata = {
+  title: {
+    default: "Gayatri Art | Signage & Fabrication, Mumbai",
+    template: "%s | Gayatri Art",
+  },
+  description:
+    "Custom sign boards, illuminated letters, ACP cladding, society name boards and flex printing from Mumbai to projects across India.",
+  keywords: [
+    "sign board maker Mumbai",
+    "ACP cladding Mumbai",
+    "acrylic sign board",
+    "LED neon sign",
+    "stainless steel letters",
+    "society name board",
+    "flex printing Mumbai",
+    "glow sign board",
+  ],
+  authors: [{ name: "Gayatri Art" }],
+  creator: "Gayatri Art",
+  openGraph: {
+    title: "Gayatri Art — Signs made to stand out.",
+    description:
+      "Signage, fabrication and printing for businesses, buildings and societies.",
+    type: "website",
+    locale: "en_IN",
+    siteName: "Gayatri Art",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Gayatri Art — Signs made to stand out.",
+    description:
+      "Signage, fabrication and printing for businesses, buildings and societies.",
+  },
+  icons: {
+    icon: "/brand/gayatri-art-logo.png",
+    shortcut: "/brand/gayatri-art-logo.png",
+    apple: "/brand/gayatri-art-logo.png",
+  },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#050706",
+  colorScheme: "dark",
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en-IN">
+      <body>{children}</body>
+    </html>
+  );
+}
