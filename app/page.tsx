@@ -327,7 +327,7 @@ export default function Home() {
       <section className="hero" id="top">
         <div className="hero-poster-frame">
           <Image
-            src="/hero-black.png?v=20261205"
+            src="/gayatri-art-landing-black.png"
             alt="Gayatri Art signage, fabrication and printing beside the illuminated Sahakar Avenue entrance"
             fill
             priority

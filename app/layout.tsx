@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     siteName: "Gayatri Art",
     images: [
       {
-        url: "/hero-black.png",
+        url: "/gayatri-art-landing-black.png",
         width: 1672,
         height: 941,
         alt: "Gayatri Art signage, fabrication and printing",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     title: "Gayatri Art — Signage, Fabrication & Printing",
     description:
       "Signage, fabrication and printing for businesses, buildings and societies.",
-    images: ["/hero-black.png"],
+    images: ["/gayatri-art-landing-black.png"],
   },
   icons: {
     icon: "/brand/gayatri-art-logo.png",
