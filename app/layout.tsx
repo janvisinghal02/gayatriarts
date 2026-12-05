@@ -21,18 +21,27 @@ export const metadata: Metadata = {
   authors: [{ name: "Gayatri Art" }],
   creator: "Gayatri Art",
   openGraph: {
-    title: "Gayatri Art — Signs made to stand out.",
+    title: "Gayatri Art — Signage, Fabrication & Printing",
     description:
       "Signage, fabrication and printing for businesses, buildings and societies.",
     type: "website",
     locale: "en_IN",
     siteName: "Gayatri Art",
+    images: [
+      {
+        url: "/hero-black.png",
+        width: 1672,
+        height: 941,
+        alt: "Gayatri Art signage, fabrication and printing",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Gayatri Art — Signs made to stand out.",
+    title: "Gayatri Art — Signage, Fabrication & Printing",
     description:
       "Signage, fabrication and printing for businesses, buildings and societies.",
+    images: ["/hero-black.png"],
   },
   icons: {
     icon: "/brand/gayatri-art-logo.png",
@@ -42,7 +51,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#050706",
+  themeColor: "#050505",
   colorScheme: "dark",
 };
 

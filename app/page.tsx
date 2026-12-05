@@ -15,8 +15,6 @@ import {
   SquareStack,
 } from "lucide-react";
 
-import { Button } from "@/components/ui/button";
-
 const whatsappUrl =
   "https://wa.me/919322236530?text=Hello%20Gayatri%20Art%2C%20I%27d%20like%20a%20quote%20for%20a%20signage%20project.";
 
@@ -268,13 +266,13 @@ const process = [
     number: "02",
     title: "Choose the right solution",
     description:
-      "We help identify a suitable format, material, finish and lighting approach for your space.",
+      "We identify the right format, material, finish and lighting approach for your space.",
   },
   {
     number: "03",
     title: "Fabrication",
     description:
-      "Your signage is produced with attention to proportion, finish and practical site requirements.",
+      "Your signage is produced with close attention to proportion, finish and practical site requirements.",
   },
   {
     number: "04",
@@ -309,114 +307,47 @@ export default function Home() {
         </a>
 
         <nav className="desktop-nav" aria-label="Primary navigation">
-          <a href="#work">Work</a>
+          <a href="#work">Projects</a>
           <a href="#services">Services</a>
           <a href="#process">Process</a>
           <a href="#contact">Contact</a>
         </nav>
 
-        <Button asChild size="sm" className="header-cta">
-          <a href={whatsappUrl} target="_blank" rel="noreferrer">
-            Get a quote
-            <ArrowDownRight />
-          </a>
-        </Button>
+        <a
+          className="header-cta"
+          href={whatsappUrl}
+          target="_blank"
+          rel="noreferrer"
+        >
+          Start a project
+          <ArrowDownRight />
+        </a>
       </header>
 
       <section className="hero" id="top">
-        <div className="hero-grid" aria-hidden="true" />
-        <div className="hero-glow hero-glow-one" aria-hidden="true" />
-        <div className="hero-glow hero-glow-two" aria-hidden="true" />
-
-        <div className="hero-copy">
-          <Eyebrow>Mumbai-based · Projects across India</Eyebrow>
-          <h1>
-            Signs made
-            <span>to stand out.</span>
-          </h1>
-          <p>
-            Custom sign boards, illuminated letters, ACP façades and print
-            solutions for businesses, buildings and societies.
-          </p>
-          <div className="hero-actions">
-            <Button asChild size="lg">
-              <a href={whatsappUrl} target="_blank" rel="noreferrer">
-                Start your project
-                <ArrowRight />
-              </a>
-            </Button>
-            <Button asChild size="lg" variant="outline">
-              <a href="#work">
-                Explore our work
-                <ArrowDownRight />
-              </a>
-            </Button>
-          </div>
-          <div className="hero-footnote" aria-label="Core capabilities">
-            <span>Signage</span>
-            <span>Fabrication</span>
-            <span>Printing</span>
-          </div>
+        <div className="hero-poster-frame">
+          <Image
+            src="/hero-black.png"
+            alt="Gayatri Art signage, fabrication and printing beside the illuminated Sahakar Avenue entrance"
+            fill
+            priority
+            unoptimized
+            sizes="100vw"
+          />
         </div>
-
-        <div className="hero-visual" aria-label="Featured Gayatri Art projects">
-          <div className="hero-image hero-image-primary">
-            <Image
-              src="/projects/07-sahakar-avenue-day.jpeg"
-              alt="Large illuminated Sahakar Avenue signage by Gayatri Art"
-              fill
-              priority
-              unoptimized
-              sizes="(max-width: 900px) 92vw, 49vw"
-            />
-            <div className="image-shade" />
-            <div className="image-label">
-              <span>Featured build</span>
-              <strong>Sahakar Avenue</strong>
-            </div>
-          </div>
-          <div className="hero-image hero-image-detail">
-            <Image
-              src="/projects/12-luxury-emblem-sign.jpeg"
-              alt="Illuminated fabricated emblem detail"
-              fill
-              priority
-              unoptimized
-              sizes="(max-width: 900px) 38vw, 18vw"
-            />
-          </div>
-          <div className="hero-image hero-image-night">
-            <Image
-              src="/projects/03-surya-hospitals-night.jpeg"
-              alt="Surya Hospitals signage illuminated at night"
-              fill
-              priority
-              unoptimized
-              sizes="(max-width: 900px) 44vw, 20vw"
-            />
-          </div>
-          <div className="hero-location">
-            <MapPin />
-            <span>
-              Fabricated in Mumbai
-              <strong>Installed across India</strong>
-            </span>
-          </div>
+        <div className="sr-only">
+          <h1>Gayatri Art</h1>
+          <p>Signage, fabrication and printing in Mumbai.</p>
         </div>
-
-        <a className="scroll-cue" href="#work" aria-label="Scroll to selected work">
-          <span>Scroll to explore</span>
-          <ArrowDownRight />
-        </a>
       </section>
 
       <section className="trust-rail" aria-label="Gayatri Art capabilities">
         <div className="trust-track">
-          {[0, 1].map((set) => (
-            <div className="trust-set" key={set} aria-hidden={set === 1}>
+          {[0, 1, 2].map((set) => (
+            <div className="trust-set" key={set} aria-hidden={set > 0}>
               <span>Dimensional letters</span>
               <i />
-              <span>Glow sign boards</span>
+              <span>Glow signage</span>
               <i />
               <span>ACP fabrication</span>
               <i />
@@ -429,19 +360,44 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="intro-section">
+        <div className="intro-kicker reveal">
+          <Eyebrow>Make the first impression count</Eyebrow>
+          <span>Est. in Mumbai · Made for everywhere</span>
+        </div>
+        <div className="intro-layout">
+          <h2 className="reveal">
+            Your name should
+            <span>own the skyline.</span>
+          </h2>
+          <div className="intro-copy reveal">
+            <p>
+              We turn walls, storefronts and structures into memorable brand
+              moments—using light, metal, acrylic, print and precise
+              fabrication.
+            </p>
+            <div className="intro-tags" aria-label="Project qualities">
+              <span>Sharp</span>
+              <span>Site-specific</span>
+              <span>Built to last</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section className="work-section" id="work">
-        <div className="section-heading">
+        <div className="section-heading reveal">
           <div>
-            <Eyebrow>Selected work</Eyebrow>
+            <Eyebrow>Selected installations · 01—21</Eyebrow>
             <h2>
-              Built for every
-              <span>kind of space.</span>
+              Proof that good work
+              <span>speaks in light.</span>
             </h2>
           </div>
           <p>
-            From high-rise identity signs and hospital façades to retail
-            fronts, reception walls and residential name boards, our work
-            spans different scales, surfaces and lighting styles.
+            Healthcare, hospitality, real estate, retail and residential
+            identities—each engineered for its own surface, distance and
+            moment.
           </p>
         </div>
 
@@ -453,49 +409,52 @@ export default function Home() {
               data-focal={project.focal}
               key={`${project.image}-${index}`}
             >
-              <Image
-                src={project.image}
-                alt={project.alt}
-                fill
-                unoptimized
-                loading="lazy"
-                sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw"
-              />
-              <div className="project-overlay" />
-              <div className="project-index">
-                {String(index + 1).padStart(2, "0")}
+              <div className="project-media">
+                <Image
+                  src={project.image}
+                  alt={project.alt}
+                  fill
+                  unoptimized
+                  loading="lazy"
+                  sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 31vw"
+                />
+                <div className="project-index">
+                  {String(index + 1).padStart(2, "0")}
+                </div>
+                <ArrowDownRight className="project-arrow" aria-hidden="true" />
               </div>
               <div className="project-caption">
                 <span>{project.category}</span>
                 <h3>{project.title}</h3>
               </div>
-              <ArrowDownRight className="project-arrow" aria-hidden="true" />
             </article>
           ))}
         </div>
 
-        <p className="portfolio-note">
-          Selected work across healthcare, retail, hospitality, real estate and
-          residential spaces.
-        </p>
+        <div className="work-outro reveal">
+          <span>Different scales. Same obsession with finish.</span>
+          <a href={whatsappUrl} target="_blank" rel="noreferrer">
+            Discuss your site <ArrowRight />
+          </a>
+        </div>
       </section>
 
       <section className="services-section" id="services">
-        <div className="services-intro">
+        <div className="services-intro reveal">
           <div>
-            <Eyebrow>What we make</Eyebrow>
+            <Eyebrow>What we build</Eyebrow>
             <h2>
-              Everything your brand
-              <span>needs to be seen.</span>
+              One studio.
+              <span>Every way to be seen.</span>
             </h2>
           </div>
           <p>
-            Need a combination of materials or finishes? We shape the solution
-            around your site, visibility and requirement.
+            We choose the form, finish and lighting around your brand, viewing
+            distance and site—not from a fixed catalogue.
           </p>
         </div>
 
-        <div className="services-grid">
+        <div className="services-list">
           {services.map((service) => {
             const Icon = service.icon;
             return (
@@ -507,19 +466,21 @@ export default function Home() {
                     fill
                     unoptimized
                     loading="lazy"
-                    sizes="(max-width: 700px) 88vw, (max-width: 1100px) 43vw, 28vw"
+                    sizes="(max-width: 700px) 88vw, 31vw"
                   />
-                  <div className="service-photo-shade" />
                 </div>
-                <div className="service-card-top">
-                  <span>{service.number}</span>
-                  <div className="service-icon">
-                    <Icon />
+                <div className="service-card-main">
+                  <div className="service-card-top">
+                    <span>{service.number}</span>
+                    <div className="service-icon">
+                      <Icon />
+                    </div>
                   </div>
-                </div>
-                <div className="service-card-copy">
-                  <h3>{service.title}</h3>
-                  <p>{service.description}</p>
+                  <div className="service-card-copy">
+                    <h3>{service.title}</h3>
+                    <p>{service.description}</p>
+                  </div>
+                  <ArrowDownRight className="service-arrow" aria-hidden="true" />
                 </div>
               </article>
             );
@@ -535,41 +496,39 @@ export default function Home() {
             fill
             unoptimized
             loading="lazy"
-            sizes="(max-width: 900px) 100vw, 48vw"
+            sizes="(max-width: 900px) 100vw, 52vw"
           />
-          <div className="statement-image-shade" />
-          <span className="statement-stamp">
+          <span className="statement-stamp" aria-hidden="true">
             <Sparkles />
-            Custom built
+            Form meets finish
           </span>
         </div>
-        <div className="statement-copy">
-          <Eyebrow>Built to belong</Eyebrow>
+        <div className="statement-copy reveal">
+          <Eyebrow>Precision is the personality</Eyebrow>
           <h2>
-            One studio.
-            <span>Many ways to make an impression.</span>
+            Not decoration.
+            <span>Identity, engineered.</span>
           </h2>
           <p>
-            Every site is different. We consider viewing distance, placement,
-            material, lighting and finish to create signage that belongs in its
-            setting—whether it sits above a shopfront, across a building façade
-            or inside a reception.
+            The right sign looks inevitable in its setting. We balance scale,
+            structure, illumination, finish and viewing distance so the result
+            belongs to the architecture—and stays unmistakably yours.
           </p>
           <div className="capability-list">
             <span>Indoor & outdoor</span>
             <span>Custom-built</span>
-            <span>Illuminated & non-illuminated</span>
-            <span>Mumbai & pan-India projects</span>
+            <span>Lit & non-lit</span>
+            <span>Mumbai & pan-India</span>
           </div>
         </div>
       </section>
 
       <section className="process-section" id="process">
-        <div className="process-heading">
-          <Eyebrow>How it works</Eyebrow>
+        <div className="process-heading reveal">
+          <Eyebrow>How we work</Eyebrow>
           <h2>
-            From idea
-            <span>to installation.</span>
+            From first thought
+            <span>to final glow.</span>
           </h2>
         </div>
         <div className="process-layout">
@@ -581,7 +540,7 @@ export default function Home() {
                 fill
                 unoptimized
                 loading="lazy"
-                sizes="(max-width: 900px) 88vw, 36vw"
+                sizes="(max-width: 900px) 88vw, 38vw"
               />
             </div>
             <div className="process-photo process-photo-small">
@@ -594,13 +553,9 @@ export default function Home() {
                 sizes="(max-width: 900px) 32vw, 13vw"
               />
             </div>
-            <div className="process-badge">
+            <div className="process-orbit" aria-hidden="true">
+              <span>Concept · Craft · Install ·</span>
               <Factory />
-              <span>
-                Concept
-                <strong>Craft</strong>
-                Install
-              </span>
             </div>
           </div>
           <ol className="process-list">
@@ -619,42 +574,41 @@ export default function Home() {
       </section>
 
       <section className="contact-section" id="contact">
-        <div className="contact-glow" aria-hidden="true" />
         <div className="contact-topline">
-          <Eyebrow>Let&apos;s make something visible</Eyebrow>
-          <span>Mumbai · India</span>
+          <Eyebrow>Ready when you are</Eyebrow>
+          <span>Dahisar East · Mumbai · India</span>
         </div>
         <div className="contact-main">
-          <div className="contact-pitch">
+          <div className="contact-pitch reveal">
             <h2>
-              Have a sign in mind?
-              <span>Let&apos;s bring it to life.</span>
+              Let&apos;s make your name
+              <span>impossible to ignore.</span>
             </h2>
             <p>
-              Tell us what you need and where it needs to go. Share a photograph
-              or reference to begin the conversation.
+              Send us the site, approximate size and your reference. We&apos;ll help
+              shape the right material, light and finish for it.
             </p>
             <div className="contact-actions">
-              <Button asChild size="lg">
-                <a href={whatsappUrl} target="_blank" rel="noreferrer">
-                  <MessageCircle />
-                  WhatsApp Gayatri Art
-                </a>
-              </Button>
-              <Button asChild size="lg" variant="outline">
-                <a href="tel:+919322236530">
-                  <Phone />
-                  Call +91 93222 36530
-                </a>
-              </Button>
+              <a
+                className="button button-dark"
+                href={whatsappUrl}
+                target="_blank"
+                rel="noreferrer"
+              >
+                <MessageCircle />
+                WhatsApp Gayatri Art
+              </a>
+              <a className="button button-outline-dark" href="tel:+919322236530">
+                <Phone />
+                +91 93222 36530
+              </a>
             </div>
             <p className="contact-tip">
-              For quicker assistance, include your location, approximate size
-              and a site photograph.
+              Tip: include a site photograph for the fastest recommendation.
             </p>
           </div>
 
-          <address className="contact-card">
+          <address className="contact-card reveal">
             <a href="tel:+919322236530" className="contact-row">
               <span className="contact-row-icon">
                 <Phone />
@@ -708,7 +662,7 @@ export default function Home() {
           <p>Signage · Fabrication · Printing</p>
         </div>
         <div className="footer-links">
-          <a href="#work">Work</a>
+          <a href="#work">Projects</a>
           <a href="#services">Services</a>
           <a href="#process">Process</a>
           <a href="#contact">Contact</a>

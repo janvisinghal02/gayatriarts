@@ -29,8 +29,12 @@ test("server-renders the Gayatri Art landing page", async () => {
 
   const html = await response.text();
   assert.match(html, /<title>Gayatri Art \| Signage &amp; Fabrication, Mumbai<\/title>/i);
-  assert.match(html, /Signs made/);
-  assert.match(html, /to stand out\./);
+  assert.match(html, /hero-black\.png/);
+  assert.match(html, /Gayatri Art/);
+  assert.match(html, /Signage, fabrication and printing in Mumbai\./);
+  assert.match(html, /17-sahakar-avenue-night\.jpeg/);
+  assert.match(html, /Your name should/);
+  assert.match(html, /own the skyline\./);
   assert.match(html, /ACP Cladding &amp; Fabrication/);
   assert.match(html, /WhatsApp Gayatri Art/);
   assert.match(html, /gayatriart@gmail\.com/);
