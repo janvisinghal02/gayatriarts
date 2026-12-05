@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
 :root {
+  --deployment-refresh: 20261205;
   --ink: #f5f5f1;
   --ink-soft: #d3d3ce;
   --paper: #050505;
