@@ -1,0 +1,28 @@
+name: Import Gayatri Art website
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - site-bundle.tar.gz
+
+permissions:
+  contents: write
+
+jobs:
+  import-site:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract website
+        run: |
+          tar -xzf site-bundle.tar.gz
+          rm site-bundle.tar.gz
+      - name: Commit website source
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Build Gayatri Art portfolio website"
+          git push
